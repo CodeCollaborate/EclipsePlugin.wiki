@@ -3,7 +3,7 @@ Welcome to the Eclipse-Plugin wiki!
 # Help  
 ## [Installing the Plugin](./Installing.md)  
 ## [Setup and Configuration](./Plugin Setup.md)
-## [General Usage](./General_Usage.md)
+## [General Usage](./General Usage.md)
 
 # General Vocabulary:  
 
