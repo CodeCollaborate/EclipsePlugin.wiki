@@ -1,5 +1,3 @@
-# Plugin Setup
-
 ## Creating an account  
 After installing the plugin for the first time, you'll be greeted with a login prompt for CodeCollaborate after starting Eclipse.  
 If this is your first time using CodeCollaborate, you can click the 'Register' button to create a new account. Be sure you double check all of your information, as it's how we'll verify your account if you need to recover it.  
