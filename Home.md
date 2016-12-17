@@ -3,7 +3,7 @@ Welcome to the Eclipse-Plugin wiki!
 Most information can be found on the pages in the side bar to the right, 
 - [Installing the Plugin](Installing)  
 - [Setup and Configuration](Plugin Setup)
-- [Projects](Projects)
+- [Project Management](Projects)
 
 # General Vocabulary  
 
