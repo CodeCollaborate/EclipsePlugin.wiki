@@ -1,1 +1,1 @@
-Need help? Contact the CodeCollaborate team at `codecollaboratesup@gmail.com`!
+Need help? Contact the CodeCollaborate team at `codecollaboratesup(at)gmail.com`!
