@@ -11,4 +11,4 @@ To add or remove a project, you must first be subscribed it.
 
 
 ## Removing yourself from a project
-As long as you are not the owner of a project, you can remove yourself from a project the same way you would remove any other user. 
+As long as you are not the owner of a project, you can remove yourself from a project the same way you would remove any other user. Simply select your username in the users list on a project and then use the minus button to remove yourself from the project.

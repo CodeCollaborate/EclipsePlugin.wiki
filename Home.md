@@ -5,9 +5,9 @@ Most information can be found on the pages in the side bar to the right,
 - [Setup and Configuration](Plugin Setup)
 - [Project Management](Projects)
 
-# General Vocabulary  
+## General Vocabulary  
 
-## Subscribe  
+### Subscribe  
 Subscribing to a project means that your local copy of the project will be kept up to date with the copy of the project on the server, as long as you stay connected to the CodeCollaborate server. This means that any time anyone else who is also subscribed to the project makes a change to it, you will also get that change. 
 
 
