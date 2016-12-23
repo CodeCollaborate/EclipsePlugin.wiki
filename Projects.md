@@ -6,8 +6,17 @@ To add a project to CodeCollaborate, use the plus button in the projects list ar
 ## Deleting a project  
 Similar to adding, a project can be removed by using the minus button in the projects list area of the Projects View. Just select the project that you want to delete from the server and then press the minus button. Note that you must be the owner of the project to delete it. 
 
+## Permissions  
+Project permissions are as follows:  
+- Read: read-only access, can subscribe to the project and view code updates in real time, but cannot edit  
+- Write: can edit, add, and remove files from the codebase, plus everything allowed by all permissions listed above  
+- Admin: can add and remove users to the project as readers and writers, plus everything allowed by all permissions listed above  
+- Owner (not assignable): can add Admin to the project, plus everything allowed by all permissions listed above
+
 ## Adding and Removing users from a project
-To add or remove a project, you must first be subscribed it. 
+To add or remove users from a project, you must first be subscribed it. In the projects view, select the project that you want to manage the users for. You should be able to see the list of users for the project in the `Users` pane to the right of the project selection.  
+From here, use the plus button to the right of the `Users` pane to add a user. The allowed permissions can be [found above](Projects#permissions)  
+You can also remove a user from this list by selecting their username in the `Users` pane and then pressing the minus button to the right of the `Users` pane.   
 
 
 ## Removing yourself from a project
