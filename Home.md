@@ -1,6 +1,6 @@
 Welcome to the Eclipse-Plugin wiki!
 
-Most information can be found on the pages in the side bar to the right, 
+Guides: 
 - [Installing the Plugin](Installing)  
 - [Setup and Configuration](Plugin Setup)
 - [Project Management](Projects)
