@@ -21,6 +21,7 @@ Project permissions are as follows:
 To add or remove users from a project, you must first be subscribed it. In the projects view, select the project that you want to manage the users for. You should be able to see the list of users for the project in the `Users` pane to the right of the project selection.  
 From here, use the plus button to the right of the `Users` pane to add a user. The allowed permissions can be [found above](Projects#permissions)  
 You can also remove a user from this list by selecting their username in the `Users` pane and then pressing the minus button to the right of the `Users` pane.   
+Please note that you cannot give someone a higher level access than you have on the project. Ex. someone with read access cannot give someone else write or admin access.
 
 
 ## Removing yourself from a project
