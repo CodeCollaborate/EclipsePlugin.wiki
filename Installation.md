@@ -1,0 +1,1 @@
+To install the CodeCollaborate Eclipse Plugin, first find the most recent version [here](https://github.com/CodeCollaborate/EclipsePlugin/releases)
