@@ -9,3 +9,5 @@ To install the CodeCollaborate Eclipse plugin:
 4. Locate the `dropins` folder. You may need to navigate deeper into the Eclipse installation folder. For example, for the Eclipse installation directory listed above, this path may be `C:\Users\your-username\eclipse\java-neon\eclipse\dropins`.
 
 5. Move the previously downloaded `.jar` file into the `dropins` directory to install the plugin. Eclipse may need to be restarted for the plugin to be detected. 
+
+That's it! See [Plugin Setup](Plugin Setup) to get started!
