@@ -10,4 +10,4 @@ To install the CodeCollaborate Eclipse plugin:
 
 5. Move the previously downloaded `.jar` file into the `dropins` directory to install the plugin. If you already have a previous installation of the CodeCollaborate Eclipse plugin, be sure to remove it. Eclipse may need to be restarted for the plugin to be detected. 
 
-That's it! See [Plugin Setup](Plugin Setup) to get started!
+That's it! See [Plugin Setup](Plugin Setup) to get started.
